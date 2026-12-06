@@ -9,7 +9,7 @@ public class Day01 : IDay
             .CountBy(i => i)
             .OrderByDescending(kv => kv.Value).Take(3)
             .Select(i => i.Key)
-            .Aggregate((acc,i)=> acc*i);
+            .Aggregate((acc, i) => acc * i);
     }
 
     public object Part2(string input)
@@ -19,6 +19,6 @@ public class Day01 : IDay
             .CountBy(i => i)
             .OrderBy(kv => kv.Value).Take(3)
             .Select(i => i.Key)
-            .Aggregate((acc,i)=> acc*i);
+            .Aggregate((acc, i) => acc * i);
     }
 }

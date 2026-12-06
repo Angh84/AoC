@@ -12,7 +12,7 @@ public class Day02 : IDay
         foreach (var instruction in input)
         {
             var nextPos = WayPoints.IndexOf(instruction);
-            distanceTraveled += GetDistance(currentPos,nextPos);
+            distanceTraveled += GetDistance(currentPos, nextPos);
             currentPos = nextPos;
         }
         return distanceTraveled;
@@ -21,7 +21,7 @@ public class Day02 : IDay
 
     public object Part2(string input)
     {
-        var instructions = input.ToList(); 
+        var instructions = input.ToList();
         var instructionLength = instructions.Count;
         var currentPos = 0;
         var sb = new StringBuilder();
